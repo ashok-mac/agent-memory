@@ -1,0 +1,21 @@
+server:
+  port: 8888
+  servlet:
+   context-path: /agentmemory
+spring:
+  application:
+    name: agentmemory
+  ai:
+    a2a:
+      server:
+        enabled: true
+
+
+
+langchain4j:
+  community:
+    dashscope:
+      chat-model:
+        api-key: <>
+        base-url: <>
+        model-name: qwen-max
